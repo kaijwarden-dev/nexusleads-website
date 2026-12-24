@@ -1,5 +1,152 @@
 <!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; frame-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:site_name" content="NexusLeads">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nexusleads.uk/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nexusleads.uk/#organisation",
+      "name": "NexusLeads",
+      "url": "https://nexusleads.uk/",
+      "logo": "https://nexusleads.uk/mark.svg",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Enquiries",
+        "url": "https://nexusleads.uk/contact.html"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nexusleads.uk/#website",
+      "url": "https://nexusleads.uk/",
+      "name": "NexusLeads",
+      "publisher": {
+        "@id": "https://nexusleads.uk/#organisation"
+      },
+      "inLanguage": "en-GB"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nexusleads.uk/#page",
+      "url": "https://nexusleads.uk/",
+      "name": "Website Audits & Competitor Intelligence | NexusLeads",
+      "description": "Find website issues that cost you enquiries, compare three to five competitors and get a prioritised action plan. Request a free website check.",
+      "inLanguage": "en-GB",
+      "isPartOf": {
+        "@id": "https://nexusleads.uk/#website"
+      },
+      "publisher": {
+        "@id": "https://nexusleads.uk/#organisation"
+      },
+      "mainEntity": [
+        {
+          "@id": "https://nexusleads.uk/#free"
+        },
+        {
+          "@id": "https://nexusleads.uk/#audit"
+        },
+        {
+          "@id": "https://nexusleads.uk/#competitors"
+        },
+        {
+          "@id": "https://nexusleads.uk/#complete"
+        },
+        {
+          "@id": "https://nexusleads.uk/#monthly"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://nexusleads.uk/#free",
+      "name": "Free website check",
+      "description": "A review of your public pages with one suggested improvement by email.",
+      "provider": {
+        "@id": "https://nexusleads.uk/#organisation"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://nexusleads.uk/contact.html?service=free",
+        "price": 0,
+        "priceCurrency": "GBP"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://nexusleads.uk/#audit",
+      "name": "Website audit",
+      "description": "A prioritised review of performance, search visibility and usability.",
+      "provider": {
+        "@id": "https://nexusleads.uk/#organisation"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://nexusleads.uk/contact.html?service=audit",
+        "price": 79,
+        "priceCurrency": "GBP"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://nexusleads.uk/#competitors",
+      "name": "Competitor intelligence",
+      "description": "Compare your offer, services and public prices with three to five competitors.",
+      "provider": {
+        "@id": "https://nexusleads.uk/#organisation"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://nexusleads.uk/contact.html?service=competitors",
+        "price": 199,
+        "priceCurrency": "GBP"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://nexusleads.uk/#complete",
+      "name": "Complete package",
+      "description": "A website audit, competitor intelligence report and combined action plan.",
+      "provider": {
+        "@id": "https://nexusleads.uk/#organisation"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://nexusleads.uk/contact.html?service=complete",
+        "price": 249,
+        "priceCurrency": "GBP"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://nexusleads.uk/#monthly",
+      "name": "Monthly monitoring",
+      "description": "Monthly updates on changes to your site and competitors’ offers.",
+      "provider": {
+        "@id": "https://nexusleads.uk/#organisation"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://nexusleads.uk/contact.html?service=monthly",
+        "price": 59,
+        "priceCurrency": "GBP",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": 59,
+          "priceCurrency": "GBP",
+          "billingDuration": "P1M",
+          "unitText": "month"
+        }
+      }
+    }
+  ]
+}
+</script>
 <title>Website Audits & Competitor Intelligence | NexusLeads</title><meta name="description" content="Find website issues that cost you enquiries, compare three to five competitors and get a prioritised action plan. Request a free website check.">
 <link rel="canonical" href="https://nexusleads.uk/">
 <meta property="og:title" content="Website Audits & Competitor Intelligence | NexusLeads"><meta property="og:description" content="Find website issues that cost you enquiries, compare three to five competitors and get a prioritised action plan. Request a free website check."><meta property="og:image" content="https://nexusleads.uk/og-image.png">
@@ -12,9 +159,9 @@
 <div class="pitch"><div class="eyebrow">Website &amp; competitor intelligence</div>
 <h1>See what’s holding<br>your <em>website back.</em></h1>
 <p>Find the issues costing you enquiries and see where your competitors have the edge.</p>
-<div class="actions"><a class="btn " href="contact.html?service=free">Get a free website check<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="samples.html" class="sample"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> View sample report</a></div></div><a class="preview" href="samples.html#audit" aria-label="View sample website audit and three priority fixes">
+<div class="actions"><a class="btn " href="contact.html?service=free">Get a free website check<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a><a href="samples.html" class="sample"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg> View sample report</a></div></div><a class="preview" href="samples.html#audit">
 <div class="head"><span class="tile "><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-laptop" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"></path><path d="M20.054 15.987H3.946"></path></svg></span><div>Website audit<small>oakandivy.example</small></div><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-ellipsis lucide-more-horizontal" aria-hidden="true"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg></div>
-<div class="chart"><div class="ring"><strong>78</strong>/100</div><div class="bars"><div>Technical health<i style="--score:85%"></i><b>85</b></div><div>On-page SEO<i style="--score:78%"></i><b>78</b></div><div>User experience<i style="--score:72%"></i><b>72</b></div><div>Accessibility<i style="--score:77%"></i><b>77</b></div></div></div>
+<div class="chart"><div class="ring"><strong>78</strong>/100</div><div class="bars"><div>Technical health<i class="score-85"></i><b>85</b></div><div>On-page SEO<i class="score-78"></i><b>78</b></div><div>User experience<i class="score-72"></i><b>72</b></div><div>Accessibility<i class="score-77"></i><b>77</b></div></div></div>
 <div class="notice"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-exclamation-point lucide-alert-triangle lucide-triangle-alert" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg>3 high-priority fixes <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></div></a></div></section>
 <section class="wrap reports" id="reports"><h2>Choose your report</h2>
 <div class="cards" id="pricing"><article><div class="head"><span class="tile "><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-laptop" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"></path><path d="M20.054 15.987H3.946"></path></svg></span><div><h3>Website audit</h3><p>Find out where visitors get stuck and what to fix first.</p></div></div>
